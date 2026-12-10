@@ -28,9 +28,9 @@ duyurular.txt dosyasını ve duyuru.sh adlı Bash betiğini oluşturdum. Cron ku
 
 ss komutu ile 8576 portunun dinlendiğini kontrol ettim. curl komutu ile sunucunun HTTP 200 OK yanıtı verdiğini doğruladım.
 
-## Adım 6 – Nginx Günlükleri
+## Adım 6 - Nginx Günlükleri
 
-Nginx access.log ve error.log dosyalarını inceledim. Sunucuya gelen istekleri ve günlük kayıtlarını kanıt dosyasına kaydettim.
+Nginx servisinin systemd günlüğünün son 5 satırını journalctl komutuyla, erişim günlüğünün son 5 satırını ise tail komutuyla görüntüledim. Elde ettiğim çıktıları kanitlar/6-gunluk.txt dosyasına kaydettim.
 
 ## Adım 7 – Yedek Alma
 
@@ -39,7 +39,6 @@ Nginx access.log ve error.log dosyalarını inceledim. Sunucuya gelen istekleri 
 ## Adım 8 – Proje Dokümantasyonu
 
 Proje boyunca gerçekleştirdiğim işlemleri README.md dosyasında açıkladım. Her aşamanın sonunda ilgili dosyaları GitHub deposuna gönderdim.
-
 ## Yapay Zekâ Kullanımı
 
 Proje sırasında Linux komutlarını anlamak, Bash betiğini hazırlamak, karşılaştığım hataları çözmek ve README.md dosyasını düzenlemek için ChatGPT'den destek aldım. Komutları kendi terminalimde çalıştırarak sonuçlarını kontrol ettim.
