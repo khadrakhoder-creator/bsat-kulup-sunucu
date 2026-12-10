@@ -1,0 +1,4 @@
+total 4.0K
+-rw-r--r-- 1 pc pc 444 Dec 10 23:54 kulup-2026-12-10.tar.gz
+srv/kulup/
+srv/kulup/index.html
